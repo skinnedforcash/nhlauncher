@@ -1,15 +1,31 @@
 [
   {
     "id": 1,
-    "date": "2026-01-08T12:00:00",
+    "date": "2026-01-01T12:00:00",
     "yoast_head_json": {
-      "title": "Changelog",
-      "description": "Multiple ui fixes, pixel bug fixes, overall consistency changes & some internal client ui fixes",
-      "og_description": "Multiple ui fixes, pixel bug fixes, overall consistency changes & some internal client ui fixes",
-      "og_url": "discord.gg/niggahack",
+      "title": "Launcher changes",
+      "description": "Added changelogs, new notifications, fixed ui consistency, multiple others i forgot",
+      "og_description": "Added changelogs, new notifications, fixed ui consistency, multiple others i forgot",
+      "og_url": "https://nhack.online",
       "og_image": [
         {
-          "url": "",
+          "url": "https://raw.githubusercontent.com/skinnedforcash/nhlauncher/main/images/nhack_logo.png",
+          "type": "image/png"
+        }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-01-08T12:00:00",
+    "yoast_head_json": {
+      "title": "Client changes",
+      "description": "More ui fixes than i can count, a new esp, multiple design fixes, some feature bugs, multiple ingame performance fixes",
+      "og_description": "More ui fixes than i can count, a new esp, multiple design fixes, some feature bugs, multiple ingame performance fixes",
+      "og_url": "https://nhack.online/changelog",
+      "og_image": [
+        {
+          "url": "https://raw.githubusercontent.com/skinnedforcash/nhlauncher/main/images/nhack_logo.png",
           "type": "image/png"
         }
       ]
