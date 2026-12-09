@@ -9,7 +9,7 @@
       "og_url": "discord.gg/niggahack",
       "og_image": [
         {
-          "url": "/images/nhack_logo.png",
+          "url": "https://raw.githubusercontent.com/skinnedforcash/nhlauncher/main/images/nhack_logo.png",
           "type": "image/png"
         }
       ]
